@@ -22,8 +22,6 @@ JWT_SECRET=change_me
 EMAIL_USER=your_email@example.com
 EMAIL_PASS=your_email_password
 CLIENT_URL=http://localhost:5500
-ADMIN_EMAIL=admin@hurrydeal.com
-ADMIN_PASSWORD=Admin#123
 ```
 
 3. Run the server:
