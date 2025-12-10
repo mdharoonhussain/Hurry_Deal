@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - HurryDeal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">HurryDeal</div>
+    <div class="flex">
+      <a href="cart.html" class="btn secondary">Cart</a>
+      <a href="index.html" class="btn secondary">Home</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h3>Checkout</h3>
+      <form id="checkout-form" class="flex" style="flex-direction:column;max-width:420px;">
+        <div class="field">
+          <label>Address</label>
+          <textarea name="address" required></textarea>
+        </div>
+        <div class="field">
+          <label>Phone</label>
+          <input name="phone" required />
+        </div>
+        <div class="field">
+          <label>Payment</label>
+          <select id="payment" name="payment" required>
+            <option value="COD">Cash on Delivery</option>
+            <option value="CARD">Card</option>
+            <option value="UPI">UPI (QR)</option>
+          </select>
+        </div>
+        <button class="btn" type="submit">Place Order</button>
+      </form>
+    </div>
+    <div class="section">
+      <h3>Summary</h3>
+      <div id="summary"></div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
+
+

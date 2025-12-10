@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - HurryDeal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Admin - HurryDeal</div>
+    <div class="flex">
+      <a href="index.html" class="btn secondary">Home</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h3>Add Product</h3>
+      <form id="product-form" class="flex" style="flex-direction:column;max-width:500px;">
+        <input name="name" placeholder="Name" required />
+        <input name="price" placeholder="Price" type="number" required />
+        <input name="category" placeholder="Category" required />
+        <input name="stock" placeholder="Stock" type="number" required />
+        <input name="image" placeholder="Image URL" />
+        <textarea name="description" placeholder="Description"></textarea>
+        <button class="btn" type="submit">Save</button>
+      </form>
+    </div>
+
+    <div class="section">
+      <h3>Products</h3>
+      <table class="table">
+        <thead>
+          <tr><th>Name</th><th>Price</th><th>Stock</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="admin-products"></tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <h3>Orders</h3>
+      <table class="table">
+        <thead>
+          <tr><th>ID</th><th>Items</th><th>Status</th><th>Actions</th></tr>
+        </thead>
+        <tbody id="admin-orders"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
+
+

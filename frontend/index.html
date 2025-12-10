@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HurryDeal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="glass">
+      <div class="logo">HurryDeal</div>
+      <div class="flex gap" id="header-actions">
+        <a id="btn-login" class="btn" href="login.html">Login</a>
+        <a id="btn-admin" class="btn ghost" href="admin-login.html"
+          >Login as Admin</a
+        >
+        <span id="user-name" class="tag hidden"></span>
+        <a id="btn-cart" class="btn ghost hidden" href="cart.html">Cart</a>
+        <button id="btn-logout" class="btn ghost hidden">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">10-minute delivery</p>
+          <h1>Groceries, skincare & essentials delivered fast.</h1>
+          <p class="muted">
+            Live stock, new-user discount, and instant checkout.
+          </p>
+          <div class="flex gap">
+            <input
+              id="search"
+              class="search"
+              placeholder="Search by product, brand, category..."
+            />
+            <button class="btn ghost" id="clear-search">Clear</button>
+          </div>
+        </div>
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+          alt="Hero"
+        />
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h3>Shop by Category</h3>
+          <div id="category-chips" class="chips"></div>
+        </div>
+        <div id="category-sections" class="stack"></div>
+        <div id="search-results" class="grid hidden"></div>
+      </section>
+    </main>
+
+    <footer>HurryDeal — 10-minute delivery</footer>
+
+    <script src="js/ui.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/home.js"></script>
+  </body>
+</html>

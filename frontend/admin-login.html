@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login - HurryDeal</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="admin-bg">
+    <header class="glass admin-header">
+      <div class="logo">HurryDeal Admin</div>
+      <a href="index.html" class="btn ghost">Home</a>
+    </header>
+
+    <div class="admin-login-wrapper">
+      <div class="admin-card">
+        <h2>Admin Access</h2>
+        <p class="admin-subtext">
+          Restricted login for authorized personnel only.
+        </p>
+
+        <form id="admin-login-form" class="admin-form">
+          <div class="field">
+            <label>Email</label>
+            <input
+              name="email"
+              type="email"
+              placeholder="admin@hurrydeal.com"
+              required
+            />
+          </div>
+
+          <div class="field password-wrapper">
+            <label>Password</label>
+            <input
+              name="password"
+              id="admin-password"
+              type="password"
+              placeholder="Enter password"
+              required
+            />
+            <span class="toggle-eye" data-target="admin-password">👁️</span>
+          </div>
+
+          <button class="btn" type="submit">Login</button>
+        </form>
+
+        <p class="status unavailable admin-status">Access Restricted.</p>
+      </div>
+    </div>
+
+    <!-- Popup Modal -->
+    <div id="popup-modal" class="popup hidden">
+      <div class="popup-box">
+        <p id="popup-message"></p>
+      </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/admin-login.js"></script>
+  </body>
+</html>

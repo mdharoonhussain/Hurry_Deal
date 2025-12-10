@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product - HurryDeal</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="glass">
+    <div class="logo">
+      <a href="index.html" style="text-decoration: none; color: inherit">HurryDeal</a>
+    </div>
+    <div class="flex gap" id="header-actions">
+      <a id="btn-login" class="btn" href="login.html">Login</a>
+      <a id="btn-admin" class="btn ghost" href="admin-login.html">Login as Admin</a>
+      <span id="user-name" class="tag hidden"></span>
+      <a id="btn-cart" class="btn ghost hidden" href="cart.html">Cart</a>
+      <button id="btn-logout" class="btn ghost hidden">Logout</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="section flex" style="align-items:flex-start; gap: 24px;">
+      <img id="p-img" src="" alt="product" style="width:320px;height:320px;object-fit:cover;border-radius:16px;box-shadow: var(--shadow);">
+      <div style="flex: 1;">
+        <h2 id="p-name" style="margin: 0 0 12px;"></h2>
+        <div id="p-price" style="font-size: 24px; font-weight: 600; color: var(--primary); margin-bottom: 12px;"></div>
+        <div id="p-status" class="status" style="margin-bottom: 16px;"></div>
+        <p id="p-desc" style="color: var(--muted); margin-bottom: 24px;"></p>
+        <div class="flex gap" style="align-items: center;">
+          <button id="btn-minus" class="btn ghost">-</button>
+          <input id="qty" type="number" value="1" min="1" style="width:80px;padding:10px;text-align:center;border:1px solid #e2e8f0;border-radius:8px;">
+          <button id="btn-plus" class="btn ghost">+</button>
+          <button id="add-cart" class="btn">Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>HurryDeal — 10-minute delivery</footer>
+
+  <script src="js/ui.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/product-page.js"></script>
+</body>
+</html>
+
